@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">hundo-app</string>
+    <string name="title_activity_main">hundo-app</string>
+    <string name="package_name">com.hundo.app</string>
+    <string name="custom_url_scheme">com.hundo.app</string>
+</resources>

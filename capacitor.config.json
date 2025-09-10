@@ -1,0 +1,8 @@
+{
+  "appId": "com.hundo.app",
+  "appName": "hundo-app",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
